@@ -1,0 +1,15 @@
+# Text-to-stereo on Wan 2.1 T2V-1.3B at 1280x720, 161 frames @ 16 fps (10 s). An 80 GB+ GPU is recommended;
+# on two 48 GB GPUs add two_gpu: true.
+backend: wan21
+model_id: Wan-AI/Wan2.1-T2V-1.3B-Diffusers
+width: 1280
+height: 720
+num_frames: 161
+fps: 16
+steps: 50
+guidance_scale: 5.0
+schedule: "5,10,15,20"
+max_disparity: "32"
+padding: 1
+seed: 0
+offload_decode: true       # park the transformer and depth model on the CPU during VAE decodes

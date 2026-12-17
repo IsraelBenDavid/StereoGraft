@@ -1,0 +1,15 @@
+# Text-to-stereo on Wan 2.1 T2V-1.3B at 1920x1088, 161 frames @ 16 fps (10 s). Needs one H200-class GPU, or two
+# 48 GB GPUs with two_gpu: true (CFG-parallel transformer + split VAE decoder); a run takes a few hours.
+backend: wan21
+model_id: Wan-AI/Wan2.1-T2V-1.3B-Diffusers
+width: 1920
+height: 1088
+num_frames: 161
+fps: 16
+steps: 50
+guidance_scale: 5.0
+schedule: "5,10,15,20"
+max_disparity: "48"
+padding: 1
+seed: 0
+offload_decode: true

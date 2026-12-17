@@ -1,0 +1,15 @@
+# Video-to-stereo on Wan 2.1 T2V-1.3B at 1280x720 (81 frames of the input).
+backend: wan21
+model_id: Wan-AI/Wan2.1-T2V-1.3B-Diffusers
+width: 1280
+height: 720
+num_frames: 81
+steps: 100
+invert_iters: 2
+guidance_scale: 5.0
+prompt: ""
+schedule: "30:80:10"
+max_disparity: "32"
+padding: 1
+seed: 0
+offload_decode: true

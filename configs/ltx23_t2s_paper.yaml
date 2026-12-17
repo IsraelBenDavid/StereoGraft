@@ -1,0 +1,13 @@
+# Text-to-stereo on LTX-2.3 (22B dev, one stage, no upsampler) with the paper's settings: 768x512, 49 frames @ 24 fps.
+# One latent cell is 32 px, so disparities are realized in steps of 32 px (d_max of 16 px or less gives no parallax).
+backend: ltx23
+width: 768
+height: 512
+num_frames: 49
+fps: 24
+steps: 50                  # Euler; LTX-2.3 guidance preset (CFG 3, STG 1 @ block 28, modality 3, rescale 0.7)
+schedule: "10:35:5"        # branch at 10, refresh at 15, 20, 25, 30, 35
+max_disparity: "32"
+padding: 1
+seed: 0
+devices: auto              # spread the transformer over every visible GPU (tested on 2 x 48 GB; 1 x 80 GB should fit but is untested)

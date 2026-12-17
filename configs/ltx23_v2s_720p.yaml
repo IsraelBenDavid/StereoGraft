@@ -1,0 +1,12 @@
+# Video-to-stereo on LTX-2.3 at 1280x736 (81 frames of the input). Pass a caption of the clip as --prompt.
+backend: ltx23
+width: 1280
+height: 736
+num_frames: 81
+steps: 100
+invert_iters: 3
+schedule: "30:80:10"
+max_disparity: "32"
+padding: 1
+seed: 0
+devices: auto

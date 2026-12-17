@@ -1,0 +1,13 @@
+# Video-to-stereo on LTX-2.3 with the paper's settings: 512x512, 81 frames, 100 Euler steps, no guidance, inversion
+# of 70 steps with 3 fixed-point iterations each. Pass a caption of the clip as --prompt.
+backend: ltx23
+width: 512
+height: 512
+num_frames: 81
+steps: 100
+invert_iters: 3
+schedule: "30:80:10"
+max_disparity: "32"
+padding: 1
+seed: 0
+devices: auto

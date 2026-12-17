@@ -1,0 +1,26 @@
+# LTX-2.3 backend. Versions of the environment this release was verified in (see tests/RESULTS.md; Python 3.11, CUDA 12.8).
+# ltx-core / ltx-pipelines 1.1.0 come from Lightricks' LTX-2 repository at commit 59ca828.
+torch==2.9.1
+torchvision==0.24.1
+torchaudio==2.9.1
+xformers==0.0.33.post2
+transformers==5.3.0
+accelerate==1.12.0
+tokenizers==0.22.2
+safetensors==0.7.0
+huggingface_hub==1.7.1
+sentencepiece==0.2.1
+av==16.1.0
+numpy==1.26.4
+scipy==1.17.0
+pillow==12.1.0
+opencv-python==4.11.0.86
+imageio==2.37.2
+imageio-ffmpeg==0.6.0
+einops==0.8.1
+pyyaml==6.0.3
+ltx-core @ git+https://github.com/Lightricks/LTX-2.git@59ca828d5ae24358832ffd7003c2306fbceeba3a#subdirectory=packages/ltx-core
+ltx-pipelines @ git+https://github.com/Lightricks/LTX-2.git@59ca828d5ae24358832ffd7003c2306fbceeba3a#subdirectory=packages/ltx-pipelines
+depth-anything-3==0.1.1
+# depth-anything-3 imports addict without declaring it (open3d >= 0.20 no longer pulls it in):
+addict==2.4.0

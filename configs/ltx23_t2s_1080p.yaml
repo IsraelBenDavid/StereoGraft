@@ -1,0 +1,14 @@
+# Text-to-stereo on LTX-2.3 at 1920x1088, 241 frames @ 24 fps (10 s). One H200, or several 48 GB GPUs.
+# With 32-px cells, d_max = 48 px is 1.5 cells. In practice it gives shifts of 0 and 32 px: only a cell sampled
+# exactly at the clip's nearest depth reaches 1.5 cells, which rounds half-to-even to 2. Use 64 for a second 32-px level.
+backend: ltx23
+width: 1920
+height: 1088
+num_frames: 241
+fps: 24
+steps: 50
+schedule: "10:35:5"
+max_disparity: "48"
+padding: 1
+seed: 0
+devices: auto

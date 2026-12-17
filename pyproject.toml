@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]   # >= 77 for the SPDX `license` string and `license-files`
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stereograft"
+version = "0.1.0"
+description = "Training-free stereo video generation and video-to-stereo conversion with a frozen video diffusion model"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"   # scipy 1.17 needs 3.11; numpy 1.26.4 has no 3.13 wheels
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Israel Ben David" },
+    { name = "Noam Issachar" },
+    { name = "Matan Levy" },
+    { name = "Dani Lischinski" },
+]
+# The two backbones need different, mutually incompatible stacks: install one of the pinned requirement
+# files (requirements-wan.txt or requirements-ltx.txt) first, then this package with --no-deps.
+dependencies = [
+    "torch>=2.4",
+    "numpy",
+    "pillow",
+    "opencv-python",
+    "imageio",
+    "imageio-ffmpeg",
+    "einops",
+    "pyyaml",
+    "huggingface_hub",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+stereograft-t2s = "stereograft.cli.t2s:main"
+stereograft-v2s = "stereograft.cli.v2s:main"
+
+[tool.setuptools.packages.find]
+include = ["stereograft*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,14 @@
+# Text-to-stereo on Wan 2.1 T2V-1.3B with the paper's settings (832x480, 81 frames @ 16 fps = 5 s).
+# One latent cell is 8 px; d_max = 32 px moves the nearest surface by 4 cells.
+backend: wan21
+model_id: Wan-AI/Wan2.1-T2V-1.3B-Diffusers
+width: 832
+height: 480
+num_frames: 81
+fps: 16
+steps: 50                  # UniPC, flow shift 3.0 (as shipped)
+guidance_scale: 5.0        # with the Wan 2.1 default negative prompt
+schedule: "5,10,15,20"     # branch at step 5, refresh at 10, 15, 20
+max_disparity: "32"        # d_max in output px; "32,48" gives two right views of one left view
+padding: 1                 # P
+seed: 0

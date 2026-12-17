@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+outputs/
+out/
+*.mp4
+*.pt
+
+# virtual environments created in the repository root (see README, Installation)
+.venv*/
