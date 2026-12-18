@@ -8,9 +8,8 @@ Israel Ben David<sup>1</sup> &nbsp;·&nbsp; Noam Issachar<sup>1</sup> &nbsp;·&n
 </p>
 
 <p align="center">
-Paper (arXiv link to be added) &nbsp;·&nbsp; <a href="https://www.ibendavid.com/stereograft/">Project page</a>
+<a href="https://arxiv.org/pdf/2612.29130">Paper</a> &nbsp;·&nbsp; <a href="https://arxiv.org/abs/2612.29130">arXiv</a> &nbsp;·&nbsp; <a href="https://www.ibendavid.com/stereograft/">Project page</a>
 </p>
-<!-- TODO: link the arXiv paper above once it has an identifier. -->
 
 <p align="center">
   <picture>
@@ -344,13 +343,14 @@ assets/                 figures for this README
 
 ## Citation
 
-> **Placeholder.** The paper is not on arXiv yet; this entry will be completed with its identifier.
+If you use this code or find the work useful, please cite the
+[paper](https://arxiv.org/abs/2612.29130):
 
 ```bibtex
 @article{bendavid2026stereograft,
   title   = {StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching},
   author  = {Ben David, Israel and Issachar, Noam and Levy, Matan and Lischinski, Dani},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  journal = {arXiv preprint arXiv:2612.29130},
   year    = {2026}
 }
 ```
