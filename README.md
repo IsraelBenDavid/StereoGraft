@@ -349,7 +349,7 @@ If you use this code or find the work useful, please cite the
 ```bibtex
 @article{david2026stereograft,
   title={StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching},
-  author={David, Israel Ben and Issachar, Noam and Levy, Matan and Lischinski, Dani},
+  author={Ben David, Israel and Issachar, Noam and Levy, Matan and Lischinski, Dani},
   journal={arXiv preprint arXiv:2612.29130},
   year={2026}
 }
