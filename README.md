@@ -8,7 +8,10 @@ Israel Ben David<sup>1</sup> &nbsp;·&nbsp; Noam Issachar<sup>1</sup> &nbsp;·&n
 </p>
 
 <p align="center">
-<a href="https://arxiv.org/pdf/2612.29130"><img src="assets/icons/paper.svg" width="16" height="16" align="absmiddle" alt=""> Paper</a> &nbsp;·&nbsp; <a href="https://arxiv.org/abs/2612.29130"><img src="assets/icons/arxiv.svg" width="16" height="16" align="absmiddle" alt=""> arXiv</a> &nbsp;·&nbsp; <a href="https://huggingface.co/papers/2612.29130"><img src="assets/icons/huggingface.svg" width="16" height="16" align="absmiddle" alt=""> Hugging Face</a> &nbsp;·&nbsp; <a href="https://www.ibendavid.com/stereograft/"><img src="assets/icons/web.svg" width="16" height="16" align="absmiddle" alt=""> Project page</a>
+<a href="https://arxiv.org/pdf/2612.29130"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/paper-dark.svg"><img src="assets/buttons/paper-light.svg" height="38" alt="Paper"></picture></a>
+<a href="https://arxiv.org/abs/2612.29130"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/arxiv-dark.svg"><img src="assets/buttons/arxiv-light.svg" height="38" alt="arXiv"></picture></a>
+<a href="https://huggingface.co/papers/2612.29130"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/huggingface-dark.svg"><img src="assets/buttons/huggingface-light.svg" height="38" alt="Hugging Face"></picture></a>
+<a href="https://www.ibendavid.com/stereograft/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/web-dark.svg"><img src="assets/buttons/web-light.svg" height="38" alt="Project page"></picture></a>
 </p>
 
 <p align="center">
