@@ -8,7 +8,7 @@ Israel Ben David<sup>1</sup> &nbsp;·&nbsp; Noam Issachar<sup>1</sup> &nbsp;·&n
 </p>
 
 <p align="center">
-<a href="https://arxiv.org/pdf/2612.29130">Paper</a> &nbsp;·&nbsp; <a href="https://arxiv.org/abs/2612.29130">arXiv</a> &nbsp;·&nbsp; <a href="https://huggingface.co/papers/2612.29130">Hugging Face</a> &nbsp;·&nbsp; <a href="https://www.ibendavid.com/stereograft/">Project page</a>
+<a href="https://arxiv.org/pdf/2612.29130"><img src="assets/icons/paper.svg" width="16" height="16" align="absmiddle" alt=""> Paper</a> &nbsp;·&nbsp; <a href="https://arxiv.org/abs/2612.29130"><img src="assets/icons/arxiv.svg" width="16" height="16" align="absmiddle" alt=""> arXiv</a> &nbsp;·&nbsp; <a href="https://huggingface.co/papers/2612.29130"><img src="assets/icons/huggingface.svg" width="16" height="16" align="absmiddle" alt=""> Hugging Face</a> &nbsp;·&nbsp; <a href="https://www.ibendavid.com/stereograft/"><img src="assets/icons/web.svg" width="16" height="16" align="absmiddle" alt=""> Project page</a>
 </p>
 
 <p align="center">
